@@ -1,0 +1,3 @@
+# /etc/ssh/sshd_config - hardening applied
+PermitRootLogin no
+Port 22
